@@ -1,0 +1,2 @@
+# chatwoot-dokploy
+chatwoot
